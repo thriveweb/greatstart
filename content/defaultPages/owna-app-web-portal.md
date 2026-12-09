@@ -55,14 +55,14 @@ accordion:
   - content: |-
       Medical records, attendance history and CWA form.
 
-      ![null](/images/uploads/owna-reports.webp)
+      ![null](/images/uploads/owna_4_records-and-reports.png)
     title: Records & Reports
   - content: >-
       You can also book a casual day, fill in handover information and let your
       centre know if your child is not attending.
 
 
-      ![null](/images/uploads/owna-create-a-post.webp)
+      ![null](/images/uploads/owna_5_quick-actions.png)
     title: Create Your Own Post
   - content: >-
       Reset your pin, password and update your details here. Please ensure you

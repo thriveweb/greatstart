@@ -26,15 +26,15 @@ accordion:
   - content: |-
       Access fact sheets, forms and Centre information
 
-      ![null](/images/uploads/owna-documents-policies.webp)
+      ![null](/images/uploads/owna_8_document-and-policies.png)
     title: Documents & Policies
-  - content: '![null](/images/uploads/owa-signing-cwa.webp)'
+  - content: '![null](/images/uploads/owna_9_cwa.png)'
     title: Sign the Complying Written Arrangement (CWA) Form
-  - content: '![null](/images/uploads/owna-sign-ddr.webp)'
+  - content: '![null](/images/uploads/owna_10_ddr.png)'
     title: Sign Direct Debit Request (DDR) Form
   - content: '![null](/images/uploads/owna_11_statement-and-invoices.png)'
     title: Statements & Invoices
-  - content: "1. \U0001F4F1 Use the hamburger icon in the top left corner (3 horizontal lines) to open the menu\n2. Select Statements/Invoices\n3. Press Make one off Payment\n4. Fill in payment details, amount to pay, and transaction description\n5. Press Make Payment\n\n![null](/images/uploads/owna_11_statement-and-invoices.png)"
+  - content: "1. Access the OWNA Parents App\U0001F4F1\r\n\n2. Click \"Latest Invoice\" on App home screen. \r\n\nOR Select \"Children\" button on app (bottom of screen) then \"Statements/Invoices\" \r\n\n3. Select \"$ Make one-off Payment\"\r\n\n4. Fill in payment details, amount to pay, and transaction description. (To view outstanding balance of account please see \"Statement and Invoices\")\r\n\n5. Press Make Payment\r\n\n \r\n\n\n\n![null](/images/uploads/owna_11_statement-and-invoices.png)"
     title: How to complete a Once-off Payment Via the OWNA Parent App
   - content: "**Overview**\n\nParents are able to upload their child/rens Immunisation History directly on the app when they are completed. We recommend tracking your child immunisation due dates to avoid impacting your Child Care Subsidy entitlement. \n\nOnce uploaded, this will send the Centre an email advising you have updated. The will also automatically update the Immunisation Matrix for the Centre.\n\n**Upload**\n\n\U0001F4F1Open the menu (hamburger icon top left)\n\n1. Select a child\n2. Open the child menu (3 dot ellipsis button in the top right)\n3. Select Upload Immunisation Record\n4. Choose the Vaccination Period (select more than one if needed)\n5. Tap on the Camera Icon to take a photo of the Immunisation Record.\n6. Press the Arrow in the top right corner to upload\n\n![null](/images/uploads/owna-immunisation-upload_02-02-2024.jpg)"
     title: Uploading Child Immunisation History

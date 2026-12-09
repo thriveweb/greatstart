@@ -21,8 +21,15 @@ accordion:
       page.
 
 
-      ![null](/images/uploads/owna-home-page.webp)
+      ![null](/images/uploads/owna_1_home-page.png)
     title: Home Page
+  - content: >-
+      Home PageOnce you have logged in you will automatically be on the home
+      page.
+
+
+      ![null](/images/uploads/owna_1_home-page-2.png)
+    title: Home Page 2
   - content: |-
       Access fact sheets, forms and Centre information
 
@@ -69,7 +76,7 @@ accordion:
       update your details on your Children enrolment forms also.
 
 
-      ![null](/images/uploads/owna-change-your-details.webp)
+      ![null](/images/uploads/owna_7_change-of-details.png)
     title: Change Your Details
 infoSection:
   description: >-

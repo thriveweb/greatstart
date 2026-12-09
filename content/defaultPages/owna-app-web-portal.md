@@ -31,7 +31,7 @@ accordion:
     title: Sign the Complying Written Arrangement (CWA) Form
   - content: '![null](/images/uploads/owna-sign-ddr.webp)'
     title: Sign Direct Debit Request (DDR) Form
-  - content: '![null](/images/uploads/owna-statments.webp)'
+  - content: '![null](/images/uploads/owna_11_statement-and-invoices.png)'
     title: Statements & Invoices
   - content: "1. \U0001F4F1 Use the hamburger icon in the top left corner (3 horizontal lines) to open the menu\n2. Select Statements/Invoices\n3. Press Make one off Payment\n4. Fill in payment details, amount to pay, and transaction description\n5. Press Make Payment\n\n![null](/images/uploads/owna_11_statement-and-invoices.png)"
     title: How to complete a Once-off Payment Via the OWNA Parent App

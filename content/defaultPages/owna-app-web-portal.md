@@ -4,6 +4,7 @@ slug: parents/owna-app-web-portal
 className: ''
 title: OWNA App & Web Portal - Guides
 downloadBanner:
+  file: /images/uploads/0_owna_parent-app-cheat-sheets_all_v12-26.pdf
   preview: /images/uploads/image_parent-cheat-sheet.png
   title: OWNA App and Web Portal - Parent Cheat Sheets
 downloadableForms:

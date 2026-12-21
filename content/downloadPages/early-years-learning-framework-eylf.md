@@ -3,8 +3,8 @@ template: DownloadPages
 slug: learning/great-start-early-learning
 title: Early Years Learning Framework (EYLF)
 downloadBanner:
-  file: /images/uploads/veyldf-framework-guide-booklet_08-2018.pdf
-  preview: /images/uploads/victorian-early-years-learning.png
+  file: /images/uploads/veyldframework_v2.pdf
+  preview: /images/uploads/veyldf_v2.jpg
   title: >-
     You can download the Victorian Early Years Learning and Development
     Framework
